@@ -1,0 +1,83 @@
+Questionnaire_Record_ID,Timestamp,Age_Group,Current Bra Size,Current Comfort,Wear Duration,Breathability,Support,Band Fit,Cup Fit,Discomfort,Post Wear Comfort,Cup Size,Breast Shape,Body Shape,Waist Size,Hip Size,Overall Comfort,Height (cm),Weight(kg)
+Q001,2026/08/10 1:38:40 pm GMT+5:30,25–34 years,34,2,24 hours,1,2,4,1,Shoulder Pain,2,A,Teardrop,Hourglass,L-(91-96 Cm),M - (97 -102 Cm),4,150,64
+Q002,2026/08/10 2:26:34 pm GMT+5:30,25–34 years,32,3,12 hours,3,3,4,3,lack of support,1,B,Teardrop,Apple,L-(91-96 Cm),2XL- (117-124 Cm),3,163,75
+Q003,2026/08/10 2:35:27 pm GMT+5:30,25–34 years,34,5,24 hours,5,5,5,5,No discomfort,5,B,Round,Hourglass,M-(81-86 Cm),S - (91-97 Cm),5,162.56,54
+Q004,2026/08/10 2:35:50 pm GMT+5:30,25–34 years,30,4,12 hours,4,4,4,4,No discomfort,4,B,Round,Rectangle,M-(81-86 Cm),S - (91-97 Cm),4,162,53
+Q005,2026/08/10 3:03:22 pm GMT+5:30,18–24 years,36,4,3-10 hours,2,2,1,2,Skin Irritation,1,B,Saggy,Pear,L-(91-96 Cm),XL- (107-114 Cm),2,157,65
+Q006,2026/08/10 3:04:23 pm GMT+5:30,18–24 years,28,4,12 hours,4,4,4,4,Shoulder Pain,4,B,Side-set,Hourglass,S -(71-76 Cm),S - (91-97 Cm),4,154,45
+Q007,2026/08/10 3:13:13 pm GMT+5:30,25–34 years,34,3,24 hours,2,2,3,1,lack of support,4,DD,Round,Apple,XL-(102-107 Cm),2XL- (117-124 Cm),3,13.97,82
+Q008,2026/08/10 3:26:06 pm GMT+5:30,18–24 years,32,4,12 hours,3,3,4,4,No discomfort,3,B,Teardrop,Apple,M-(81-86 Cm),L - (102-107 Cm),4,155,51.9
+Q009,2026/08/10 3:27:25 pm GMT+5:30,18–24 years,36,3,3-10 hours,2,2,2,3,Tight Band,2,C,Teardrop,Hourglass,S -(71-76 Cm),L - (102-107 Cm),3,160,78
+Q010,2026/08/10 4:05:54 pm GMT+5:30,18–24 years,30,3,less than 1 hour,3,3,3,3,No discomfort,3,A,Side-set,Rectangle,S -(71-76 Cm),S - (91-97 Cm),3,172,47
+Q011,2026/08/10 4:06:30 pm GMT+5:30,18–24 years,32,4,12 hours,3,4,2,3,Tight Band,3,B,wideset,Apple,M-(81-86 Cm),M - (97 -102 Cm),2,154.94,61
+Q012,2026/08/10 4:28:06 pm GMT+5:30,35–44 years,40,1,24 hours,2,2,1,1,Shoulder Pain,2,DD,Bell-shape,Inverted triangle,L-(91-96 Cm),L - (102-107 Cm),4,110,65
+Q013,2026/08/10 5:06:42 pm GMT+5:30,18–24 years,32,4,12 hours,4,4,4,4,Shoulder Pain,3,B,Round,Hourglass,M-(81-86 Cm),S - (91-97 Cm),4,160,50
+Q014,2026/08/10 5:56:33 pm GMT+5:30,18–24 years,36,3,12 hours,3,3,2,3,Tight Band,2,F,Side-set,Hourglass,XL-(102-107 Cm),2XL- (117-124 Cm),3,162,69
+Q015,2026/08/10 5:59:55 pm GMT+5:30,18–24 years,32,1,1-6 hourr,2,3,3,1,breast discomfort,1,D,Side-set,Apple,M-(81-86 Cm),M - (97 -102 Cm),2,164,64
+Q016,2026/08/10 5:59:56 pm GMT+5:30,18–24 years,36,3,3-10 hours,4,2,4,4,lack of support,4,C,Bell-shape,Rectangle,M-(81-86 Cm),M - (97 -102 Cm),4,171,69
+Q017,2026/08/10 6:03:54 pm GMT+5:30,18–24 years,32,4,24 hours,4,4,5,5,Tight Band,4,C,Teardrop,Hourglass,L-(91-96 Cm),XL- (107-114 Cm),4,165,65
+Q018,2026/08/10 6:04:56 pm GMT+5:30,18–24 years,34,3,24 hours,3,4,2,4,heat/sweating,2,B,Round,Rectangle,M-(81-86 Cm),M - (97 -102 Cm),3,169,60
+Q019,2026/08/10 6:05:31 pm GMT+5:30,18–24 years,34,2,12 hours,2,3,3,2,Strap pressure,3,C,Side-set,Hourglass,M-(81-86 Cm),M - (97 -102 Cm),3,152,57
+Q020,2026/08/10 6:07:14 pm GMT+5:30,18–24 years,32,3,12 hours,4,3,4,3,Back Pain,3,B,Side-set,Rectangle,XS - (61-66 Cm),XS - (86-91 Cm),3,154,40
+Q021,2026/08/10 6:12:04 pm GMT+5:30,18–24 years,32,5,24 hours,4,4,4,3,No discomfort,4,C,Side-set,Rectangle,S -(71-76 Cm),S - (91-97 Cm),4,167,57
+Q022,2026/08/10 6:12:39 pm GMT+5:30,18–24 years,32,5,24 hours,5,5,5,5,breast discomfort,5,C,East-west,Pear,L-(91-96 Cm),M - (97 -102 Cm),1,164,65
+Q023,2026/08/10 6:12:44 pm GMT+5:30,18–24 years,34,3,12 hours,2,4,3,4,heat/sweating,4,B,Side-set,Rectangle,M-(81-86 Cm),M - (97 -102 Cm),3,164,55
+Q024,2026/08/10 6:13:13 pm GMT+5:30,18–24 years,32,3,24 hours,3,3,4,3,Strap pressure,2,C,Round,Rectangle,S -(71-76 Cm),S - (91-97 Cm),2,158,52
+Q025,2026/08/10 6:13:17 pm GMT+5:30,18–24 years,36,3,3-10 hours,3,3,3,3,Back Pain,2,D,Round,Hourglass,M-(81-86 Cm),L - (102-107 Cm),3,167,62
+Q026,2026/08/10 6:13:18 pm GMT+5:30,18–24 years,34,4,1-6 hourr,3,4,5,5,heat/sweating,3,D,Narrow,Rectangle,M-(81-86 Cm),M - (97 -102 Cm),4,165,56
+Q027,2026/08/10 6:13:26 pm GMT+5:30,18–24 years,32,4,12 hours,2,3,4,3,Strap pressure,4,C,Asymmetrical,Hourglass,S -(71-76 Cm),S - (91-97 Cm),3,164.5,57
+Q028,2026/08/10 6:13:28 pm GMT+5:30,18–24 years,32,3,12 hours,3,2,2,2,Tight Band,2,B,Side-set,Triangle,XS - (61-66 Cm),S - (91-97 Cm),3,15,50
+Q029,2026/08/10 6:13:28 pm GMT+5:30,18–24 years,34,3,12 hours,3,2,2,3,lack of support,2,C,Side-set,Hourglass,S -(71-76 Cm),S - (91-97 Cm),3,,50
+Q030,2026/08/10 6:13:52 pm GMT+5:30,18–24 years,34,3,3-10 hours,3,4,3,3,Skin Irritation,2,C,Teardrop,Diamond,S -(71-76 Cm),S - (91-97 Cm),3,162,55
+Q031,2026/08/10 6:17:48 pm GMT+5:30,18–24 years,32,4,3-10 hours,4,5,4,5,No discomfort,3,D,Teardrop,Hourglass,S -(71-76 Cm),2XS - (81-86 Cm),4,171,58
+Q032,2026/08/10 6:19:08 pm GMT+5:30,18–24 years,30,3,24 hours,3,4,3,2,Strap pressure,3,D,Asymmetrical,Hourglass,S -(71-76 Cm),M - (97 -102 Cm),3,156,45
+Q033,2026/08/10 6:20:05 pm GMT+5:30,18–24 years,42,4,1-6 hourr,3,4,4,4,heat/sweating,3,B,Saggy,Pear,XL-(102-107 Cm),2XL- (117-124 Cm),3,162,77
+Q034,2026/08/10 6:20:57 pm GMT+5:30,25–34 years,34,4,12 hours,3,3,4,4,No discomfort,2,C,Teardrop,Hourglass,S -(71-76 Cm),XS - (86-91 Cm),4,164,54
+Q035,2026/08/10 6:23:20 pm GMT+5:30,18–24 years,44,4,12 hours,2,3,5,4,Back Pain,1,DD,Saggy,Apple,XL-(102-107 Cm),2XL- (117-124 Cm),3,175,105
+Q036,2026/08/10 6:24:29 pm GMT+5:30,18–24 years,34,3,24 hours,4,3,4,4,Skin Irritation,2,B,Teardrop,Hourglass,S -(71-76 Cm),L - (102-107 Cm),3,167,70
+Q037,2026/08/10 6:27:56 pm GMT+5:30,18–24 years,36,5,24 hours,5,5,5,2,lack of support,5,D,Teardrop,Pear,M-(81-86 Cm),M - (97 -102 Cm),5,165,70
+Q038,2026/08/10 6:30:56 pm GMT+5:30,18–24 years,32,5,24 hours,5,5,4,4,No discomfort,4,B,Narrow,Triangle,M-(81-86 Cm),M - (97 -102 Cm),5,161,55
+Q039,2026/08/10 6:31:14 pm GMT+5:30,18–24 years,32,4,12 hours,4,4,3,3,lack of support,2,B,Side-set,Rectangle,XS - (61-66 Cm),XS - (86-91 Cm),4,164,50
+Q040,2026/08/10 6:35:35 pm GMT+5:30,18–24 years,32,4,24 hours,4,4,4,5,Tight Band,4,B,Side-set,Rectangle,M-(81-86 Cm),S - (91-97 Cm),4,154,56
+Q041,2026/08/10 6:36:30 pm GMT+5:30,18–24 years,32,3,12 hours,4,3,2,4,Shoulder Pain,3,C,Teardrop,Hourglass,S -(71-76 Cm),S - (91-97 Cm),4,165,61
+Q042,2026/08/10 6:38:45 pm GMT+5:30,18–24 years,38,4,12 hours,3,3,3,2,heat/sweating,3,C,Narrow,Pear,XL-(102-107 Cm),XL- (107-114 Cm),3,173,85
+Q043,2026/08/10 6:43:26 pm GMT+5:30,25–34 years,42,4,3-10 hours,4,4,4,4,No discomfort,3,DD,Asymmetrical,Pear,L-(91-96 Cm),L - (102-107 Cm),4,148,75
+Q044,2026/08/10 6:47:38 pm GMT+5:30,18–24 years,32,3,24 hours,3,4,2,4,heat/sweating,4,C,Bell-shape,Rectangle,M-(81-86 Cm),M - (97 -102 Cm),4,155,55
+Q045,2026/08/10 6:48:58 pm GMT+5:30,18–24 years,32,4,24 hours,4,3,3,3,Tight Band,4,B,Teardrop,Hourglass,S -(71-76 Cm),M - (97 -102 Cm),3,161,54
+Q046,2026/08/10 6:50:41 pm GMT+5:30,18–24 years,32,2,12 hours,4,3,2,3,Skin Irritation,3,B,Teardrop,Hourglass,M-(81-86 Cm),M - (97 -102 Cm),3,152,49
+Q047,2026/08/10 6:50:43 pm GMT+5:30,18–24 years,30,4,3-10 hours,5,3,4,4,Skin Irritation,3,B,Round,Hourglass,S -(71-76 Cm),XS - (86-91 Cm),4,149,38
+Q048,2026/08/10 6:55:13 pm GMT+5:30,18–24 years,32,3,24 hours,3,2,2,3,Strap pressure,2,A,Bell-shape,Pear,M-(81-86 Cm),M - (97 -102 Cm),3,155,55
+Q049,2026/08/10 6:55:38 pm GMT+5:30,18–24 years,32,4,24 hours,4,4,4,4,No discomfort,3,B,Side-set,Pear,M-(81-86 Cm),XS - (86-91 Cm),3,161.5,52
+Q050,2026/08/10 6:55:38 pm GMT+5:30,18–24 years,30,3,12 hours,4,4,2,4,Tight Band,3,B,Side-set,Diamond,S -(71-76 Cm),XS - (86-91 Cm),3,153,47.1
+Q051,2026/08/10 6:57:28 pm GMT+5:30,18–24 years,32,4,12 hours,3,3,3,3,Strap pressure,4,C,Asymmetrical,Rectangle,M-(81-86 Cm),M - (97 -102 Cm),4,162,62
+Q052,2026/08/10 7:00:15 pm GMT+5:30,25–34 years,38,1,24 hours,3,4,4,1,Tight Band,3,D,Round,Rectangle,2XL-(112-117 Cm),XL- (107-114 Cm),1,174,88
+Q053,2026/08/10 7:00:36 pm GMT+5:30,25–34 years,40,4,24 hours,5,5,5,5,Tight Band,3,C,Bell-shape,Rectangle,2XL-(112-117 Cm),2XL- (117-124 Cm),4,157,81
+Q054,2026/08/10 7:06:41 pm GMT+5:30,25–34 years,40,4,12 hours,4,4,3,4,Strap pressure,4,DD,Round,Pear,2XL-(112-117 Cm),2XL- (117-124 Cm),3,,80
+Q055,2026/08/10 7:13:45 pm GMT+5:30,18–24 years,30,3,3-10 hours,3,3,2,3,Strap pressure,2,D,Asymmetrical,Apple,XL-(102-107 Cm),XL- (107-114 Cm),3,,50
+Q056,2026/08/10 7:14:18 pm GMT+5:30,18–24 years,32,5,3-10 hours,5,3,5,5,heat/sweating,1,B,Side-set,Inverted triangle,S -(71-76 Cm),S - (91-97 Cm),5,170,58
+Q057,2026/08/10 7:14:21 pm GMT+5:30,18–24 years,32,5,12 hours,4,4,5,4,No discomfort,4,C,Conical,Triangle,S -(71-76 Cm),M - (97 -102 Cm),4,168,53
+Q058,2026/08/10 7:20:56 pm GMT+5:30,25–34 years,38,4,12 hours,4,4,4,4,No discomfort,4,D,Bell-shape,Apple,XL-(102-107 Cm),M - (97 -102 Cm),4,141,60
+Q059,2026/08/10 8:12:31 pm GMT+5:30,25–34 years,36,4,12 hours,4,4,4,4,No discomfort,3,D,Round,Pear,XL-(102-107 Cm),2XL- (117-124 Cm),4,170,90
+Q060,2026/08/10 8:16:08 pm GMT+5:30,18–24 years,32,5,24 hours,5,5,5,5,heat/sweating,5,B,Round,Pear,XS - (61-66 Cm),XS - (86-91 Cm),5,158,47
+Q061,2026/08/10 9:55:07 pm GMT+5:30,18–24 years,34,3,1-6 hourr,2,2,2,3,breast discomfort,3,D,Teardrop,Inverted triangle,S -(71-76 Cm),XS - (86-91 Cm),4,170.18,54
+Q062,2026/08/10 10:06:29 pm GMT+5:30,35–44 years,40,4,12 hours,3,3,2,3,Strap pressure,2,D,Round,Apple,3XL -(112-127 Cm),3XL- (124-135 Cm),3,5.5,94
+Q063,2026/08/10 10:29:43 pm GMT+5:30,18–24 years,34,3,3-10 hours,4,4,2,5,Tight Band,2,C,wideset,Rectangle,XS - (61-66 Cm),S - (91-97 Cm),3,164.592,51
+Q064,2026/08/10 10:57:05 pm GMT+5:30,25–34 years,34,4,12 hours,4,4,4,4,heat/sweating,3,B,Narrow,Hourglass,L-(91-96 Cm),L - (102-107 Cm),4,161,64
+Q065,2026/08/10 11:59:25 pm GMT+5:30,18–24 years,34,4,24 hours,4,4,4,4,Shoulder Pain,3,D,Bell-shape,Apple,L-(91-96 Cm),L - (102-107 Cm),4,154,60
+Q066,2026/08/11 7:48:34 am GMT+5:30,18–24 years,36,4,24 hours,4,4,4,4,heat/sweating,3,B,Side-set,Rectangle,M-(81-86 Cm),XL- (107-114 Cm),4,165,72
+Q067,2026/08/11 10:29:08 am GMT+5:30,25–34 years,32,4,24 hours,4,4,3,3,Tight Band,4,B,Round,Rectangle,M-(81-86 Cm),M - (97 -102 Cm),4,158.496,45
+Q068,2026/08/11 1:08:16 pm GMT+5:30,25–34 years,36,3,3-10 hours,5,4,3,4,Back Pain,2,D,Teardrop,Hourglass,L-(91-96 Cm),XL- (107-114 Cm),3,172,69
+Q069,2026/08/11 3:17:58 pm GMT+5:30,18–24 years,38,4,12 hours,4,3,4,4,Skin Irritation,4,B,Side-set,Apple,XL-(102-107 Cm),XL- (107-114 Cm),4,160,84
+Q070,2026/08/11 3:19:47 pm GMT+5:30,35–44 years,48,2,24 hours,2,3,3,1,heat/sweating,1,C,Round,Pear,3XL -(112-127 Cm),2XL- (117-124 Cm),1,110,65
+Q071,2026/08/11 3:20:53 pm GMT+5:30,25–34 years,52,2,12 hours,1,1,1,1,lack of support,1,DD,Side-set,Inverted triangle,4XL-(132-155 Cm),3XL- (124-135 Cm),1,105,70
+Q072,2026/08/11 3:23:05 pm GMT+5:30,18–24 years,34,4,24 hours,4,4,4,4,lack of support,4,F,wideset,Hourglass,3XL -(112-127 Cm),2XL- (117-124 Cm),4,118,80
+Q073,2026/08/11 3:24:58 pm GMT+5:30,35–44 years,38,4,1-6 hourr,3,4,4,4,breast discomfort,4,C,Teardrop,Rectangle,XL-(102-107 Cm),L - (102-107 Cm),4,124,78
+Q074,2026/08/11 3:26:37 pm GMT+5:30,35–44 years,46,5,24 hours,5,5,5,5,Strap pressure,2,E,Side-set,Triangle,3XL -(112-127 Cm),XL- (107-114 Cm),2,154,87
+Q075,2026/08/11 3:28:13 pm GMT+5:30,35–44 years,44,3,12 hours,3,3,3,3,Shoulder Pain,2,A,Saggy,Diamond,M-(81-86 Cm),L - (102-107 Cm),2,176,56
+Q076,2026/08/11 3:29:40 pm GMT+5:30,35–44 years,38,2,12 hours,3,2,3,2,Back Pain,2,E,wideset,Pear,M-(81-86 Cm),M - (97 -102 Cm),2,162,60
+Q077,2026/08/11 3:32:29 pm GMT+5:30,18–24 years,28,3,24 hours,2,4,2,2,Skin Irritation,2,A,Asymmetrical,Triangle,XS - (61-66 Cm),S - (91-97 Cm),2,170,45
+Q078,2026/08/11 3:34:00 pm GMT+5:30,25–34 years,44,2,24 hours,2,2,2,2,Skin Irritation,2,G,Round,Diamond,L-(91-96 Cm),M - (97 -102 Cm),2,150,60
+Q079,2026/08/11 3:35:24 pm GMT+5:30,18–24 years,44,4,24 hours,3,4,2,2,heat/sweating,2,B,Teardrop,Rectangle,M-(81-86 Cm),L - (102-107 Cm),2,120,65
+Q080,2026/08/11 3:40:45 pm GMT+5:30,35–44 years,50,4,24 hours,4,4,2,2,lack of support,2,D,Narrow,Apple,M-(81-86 Cm),L - (102-107 Cm),2,170,75
+Q081,2026/08/11 3:42:25 pm GMT+5:30,25–34 years,48,4,24 hours,3,2,2,2,Strap pressure,2,F,Bell-shape,Hourglass,XL-(102-107 Cm),L - (102-107 Cm),2,130,65
+Q082,2026/08/11 3:44:13 pm GMT+5:30,18–24 years,42,4,24 hours,3,4,2,2,breast discomfort,2,H,Saggy,Apple,L-(91-96 Cm),M - (97 -102 Cm),3,105,68
